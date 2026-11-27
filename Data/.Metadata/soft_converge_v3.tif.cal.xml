@@ -1,0 +1,508 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Item xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/LeicaMicrosystems.DataEntities.V3_2">
+  <Id>2030abd0-8396-4491-aa9c-6ecf940d7ab1</Id>
+  <ParentId i:nil="true" />
+  <LinkedItemId i:nil="true" />
+  <Type>Computer</Type>
+  <SubType i:nil="true" />
+  <Index i:nil="true" />
+  <Name>Computer</Name>
+  <FolderTypeId i:nil="true" />
+  <Keywords i:nil="true" />
+  <LastModifiedDate>0001-01-01T00:00:00</LastModifiedDate>
+  <Owner i:nil="true" />
+  <Reader i:nil="true" />
+  <Children>
+    <Item>
+      <Id>09455e49-1c79-4f41-bbe8-56bb5dda2fff</Id>
+      <ParentId>2030abd0-8396-4491-aa9c-6ecf940d7ab1</ParentId>
+      <LinkedItemId i:nil="true" />
+      <Type>Drive</Type>
+      <SubType>BOOTCAMP (C:)</SubType>
+      <Index i:nil="true" />
+      <Name>C:\</Name>
+      <FolderTypeId i:nil="true" />
+      <Keywords i:nil="true" />
+      <LastModifiedDate>0001-01-01T00:00:00</LastModifiedDate>
+      <Owner i:nil="true" />
+      <Reader i:nil="true" />
+      <Children>
+        <Item>
+          <Id>96a63fb6-b359-4d13-91f5-b49d383f4622</Id>
+          <ParentId>09455e49-1c79-4f41-bbe8-56bb5dda2fff</ParentId>
+          <LinkedItemId i:nil="true" />
+          <Type>Folder</Type>
+          <SubType i:nil="true" />
+          <Index i:nil="true" />
+          <Name>Users</Name>
+          <FolderTypeId i:nil="true" />
+          <Keywords i:nil="true" />
+          <LastModifiedDate>0001-01-01T00:00:00</LastModifiedDate>
+          <Owner i:nil="true" />
+          <Reader i:nil="true" />
+          <Children>
+            <Item>
+              <Id>ed81bc9a-befd-4615-8259-aec4b46414a7</Id>
+              <ParentId>96a63fb6-b359-4d13-91f5-b49d383f4622</ParentId>
+              <LinkedItemId i:nil="true" />
+              <Type>Folder</Type>
+              <SubType i:nil="true" />
+              <Index i:nil="true" />
+              <Name>U of T</Name>
+              <FolderTypeId i:nil="true" />
+              <Keywords i:nil="true" />
+              <LastModifiedDate>0001-01-01T00:00:00</LastModifiedDate>
+              <Owner i:nil="true" />
+              <Reader i:nil="true" />
+              <Children>
+                <Item>
+                  <Id>eca93da0-21e0-4816-bd35-dc6259a7ecb0</Id>
+                  <ParentId>ed81bc9a-befd-4615-8259-aec4b46414a7</ParentId>
+                  <LinkedItemId i:nil="true" />
+                  <Type>Folder</Type>
+                  <SubType i:nil="true" />
+                  <Index i:nil="true" />
+                  <Name>Desktop</Name>
+                  <FolderTypeId i:nil="true" />
+                  <Keywords i:nil="true" />
+                  <LastModifiedDate>0001-01-01T00:00:00</LastModifiedDate>
+                  <Owner i:nil="true" />
+                  <Reader i:nil="true" />
+                  <Children>
+                    <Item>
+                      <Id>5ba1f57a-f8e7-4078-81d8-82be3618be8b</Id>
+                      <ParentId>eca93da0-21e0-4816-bd35-dc6259a7ecb0</ParentId>
+                      <LinkedItemId i:nil="true" />
+                      <Type>Folder</Type>
+                      <SubType i:nil="true" />
+                      <Index i:nil="true" />
+                      <Name>AER210_Hat</Name>
+                      <FolderTypeId i:nil="true" />
+                      <Keywords i:nil="true" />
+                      <LastModifiedDate>2026-11-18T16:55:21.8574748-05:00</LastModifiedDate>
+                      <Owner i:nil="true" />
+                      <Reader i:nil="true" />
+                      <Children>
+                        <Item>
+                          <Id>cdc23af7-ac01-430d-b213-ed7cadf0874d</Id>
+                          <ParentId>5ba1f57a-f8e7-4078-81d8-82be3618be8b</ParentId>
+                          <LinkedItemId i:nil="true" />
+                          <Type>Collection</Type>
+                          <SubType>Image</SubType>
+                          <Index i:nil="true" />
+                          <Name>soft_converge_v3.tif</Name>
+                          <FolderTypeId i:nil="true" />
+                          <Keywords></Keywords>
+                          <LastModifiedDate>2026-11-18T16:55:22.6785217-05:00</LastModifiedDate>
+                          <Owner i:nil="true" />
+                          <Reader i:nil="true" />
+                          <Children>
+                            <Item>
+                              <Id>7c04bd86-cd8f-4334-a971-515dded3ceba</Id>
+                              <ParentId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ParentId>
+                              <LinkedItemId i:nil="true" />
+                              <Type>Leaf</Type>
+                              <SubType>Image</SubType>
+                              <Index i:nil="true" />
+                              <Name>soft_converge_v3.tif</Name>
+                              <FolderTypeId i:nil="true" />
+                              <Keywords></Keywords>
+                              <LastModifiedDate>2026-11-18T16:55:22.1174896-05:00</LastModifiedDate>
+                              <Owner i:nil="true" />
+                              <Reader i:nil="true" />
+                              <Children>
+                                <Item>
+                                  <Id>9c4d23ef-d25e-4a12-9493-b8e57bd3a751</Id>
+                                  <ParentId>7c04bd86-cd8f-4334-a971-515dded3ceba</ParentId>
+                                  <LinkedItemId i:nil="true" />
+                                  <Type>Derived</Type>
+                                  <SubType>Image</SubType>
+                                  <Index i:nil="true" />
+                                  <Name>soft_converge_v3.tif.thb</Name>
+                                  <FolderTypeId i:nil="true" />
+                                  <Keywords></Keywords>
+                                  <LastModifiedDate>2026-11-18T16:55:22.1174896-05:00</LastModifiedDate>
+                                  <Owner i:nil="true" />
+                                  <Reader i:nil="true" />
+                                </Item>
+                              </Children>
+                            </Item>
+                            <Item>
+                              <Id>086c5471-dae5-4b0b-9107-a7093ddd26e3</Id>
+                              <ParentId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ParentId>
+                              <LinkedItemId i:nil="true" />
+                              <Type>Leaf</Type>
+                              <SubType>SNR</SubType>
+                              <Index i:nil="true" />
+                              <Name>soft_converge_v3.tif.snr</Name>
+                              <FolderTypeId i:nil="true" />
+                              <Keywords></Keywords>
+                              <LastModifiedDate>2026-11-18T16:55:22.0424853-05:00</LastModifiedDate>
+                              <Owner i:nil="true" />
+                              <Reader i:nil="true" />
+                            </Item>
+                            <Item>
+                              <Id>8011329a-95f3-49d9-af50-c9da07d6c226</Id>
+                              <ParentId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ParentId>
+                              <LinkedItemId i:nil="true" />
+                              <Type>Leaf</Type>
+                              <SubType>DXAnnotationData</SubType>
+                              <Index i:nil="true" />
+                              <Name>soft_converge_v3.tif.anx</Name>
+                              <FolderTypeId i:nil="true" />
+                              <Keywords></Keywords>
+                              <LastModifiedDate>2026-11-18T16:55:22.0614864-05:00</LastModifiedDate>
+                              <Owner i:nil="true" />
+                              <Reader i:nil="true" />
+                            </Item>
+                            <Item>
+                              <Id>4d9e6373-208e-4323-826a-1bbba9db611e</Id>
+                              <ParentId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ParentId>
+                              <LinkedItemId i:nil="true" />
+                              <Type>Leaf</Type>
+                              <SubType>DXScaleBarSettingsData</SubType>
+                              <Index i:nil="true" />
+                              <Name>soft_converge_v3.tif.sbx</Name>
+                              <FolderTypeId i:nil="true" />
+                              <Keywords></Keywords>
+                              <LastModifiedDate>2026-11-18T16:55:22.0634865-05:00</LastModifiedDate>
+                              <Owner i:nil="true" />
+                              <Reader i:nil="true" />
+                            </Item>
+                            <Item>
+                              <Id>443e146a-e544-4ee3-b1f8-48ed2da0d2c0</Id>
+                              <ParentId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ParentId>
+                              <LinkedItemId i:nil="true" />
+                              <Type>Leaf</Type>
+                              <SubType>DXExtendedAnnotationData</SubType>
+                              <Index i:nil="true" />
+                              <Name>soft_converge_v3.tif.eax</Name>
+                              <FolderTypeId i:nil="true" />
+                              <Keywords></Keywords>
+                              <LastModifiedDate>2026-11-18T16:55:22.0664867-05:00</LastModifiedDate>
+                              <Owner i:nil="true" />
+                              <Reader i:nil="true" />
+                            </Item>
+                          </Children>
+                          <ItemValues>
+                            <ItemValue>
+                              <Id>debe546a-7efd-4bca-a1d1-06fc8620309e</Id>
+                              <ItemId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ItemId>
+                              <Name>Image_Description</Name>
+                              <Value xmlns:d16p1="http://www.w3.org/2001/XMLSchema" i:type="d16p1:string"></Value>
+                            </ItemValue>
+                            <ItemValue>
+                              <Id>03d29cc4-b473-4fee-befe-68cef5a408f9</Id>
+                              <ItemId>cdc23af7-ac01-430d-b213-ed7cadf0874d</ItemId>
+                              <Name>Image_Notes</Name>
+                              <Value xmlns:d16p1="http://www.w3.org/2001/XMLSchema" i:type="d16p1:string"></Value>
+                            </ItemValue>
+                          </ItemValues>
+                          <LasImage>
+                            <Id>cdc23af7-ac01-430d-b213-ed7cadf0874d</Id>
+                            <Included>false</Included>
+                            <Processed>true</Processed>
+                            <UnitName>Microns</UnitName>
+                            <CreationUserName>UofT-PC\U of T</CreationUserName>
+                            <ModificationUserName>UofT-PC\U of T</ModificationUserName>
+                            <AcquiredDate>2026-11-18T16:55:21.8674753-05:00</AcquiredDate>
+                            <CreationDate>2026-11-18T16:55:21.8574748-05:00</CreationDate>
+                            <ImportDate i:nil="true" />
+                            <XMetresPerPixel>6.4499969482421866E-07</XMetresPerPixel>
+                            <YMetresPerPixel>6.4499969482421866E-07</YMetresPerPixel>
+                            <BitDepth>32</BitDepth>
+                            <NumPixelsX>1392</NumPixelsX>
+                            <NumPixelsY>1040</NumPixelsY>
+                            <FileSize>5791010</FileSize>
+                            <DecimalPlaces>3</DecimalPlaces>
+                            <Camera>
+                              <Id>cdc23af7-ac01-430d-b213-ed7cadf0874d</Id>
+                              <Name>DFC310 FX</Name>
+                              <Serial_Number>725653514</Serial_Number>
+                              <Exposure>163.0 ms</Exposure>
+                              <Gamma>1.22</Gamma>
+                              <Gain>10.0 x</Gain>
+                              <Auto_Exposure>Off</Auto_Exposure>
+                              <Brightness i:nil="true" />
+                              <Black_Clip>76</Black_Clip>
+                              <White_Clip>170</White_Clip>
+                              <Image_Type>Colour</Image_Type>
+                              <Capture_Format>1392 x 1040,    Full Frame HQ</Capture_Format>
+                              <Shading>(None)</Shading>
+                              <Sharpening>Off</Sharpening>
+                            </Camera>
+                            <ImageValues>
+                              <ImageValue>
+                                <Id>f3e6a8f8-e070-439c-a14c-bd5685299bf7</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Contrast_Method</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">FLUO</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>51b5a0fa-3f77-4a60-99fc-22493d1bae91</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Stand_Serial_Number</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">394067</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>2139a6f3-73a2-4946-816f-7bf75d982207</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Stand_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">DMI4000B</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>046ac520-415b-4300-a180-31331e5cd70e</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Stand_Configuration_Software_Version_Infos</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">O326F167</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>a527233e-e9d8-4be6-ab64-58de4cfdf9ea</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Lamp</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">0</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>0c6710d6-b2af-48e8-8f0e-eae21cd8d9ca</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Condenser_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">S28</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>5d7b7a30-0ecd-4473-a861-9efea0483f0b</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Condenser_Article_No</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">11522106</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>1870cc28-548b-4aa6-afa1-997726b3c37d</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Condenserturret_Prism_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">BF</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>5ae39cb7-b6cc-4b57-95a4-e5d73a938ee7</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Magnification</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">10</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>98abc30e-0d4c-4144-b6f4-373865b23019</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Article_No</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">11506507</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>4f60cbd2-9fca-4f74-940a-81502cf951ac</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Aperture</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.30</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>0a82b2a9-ceee-4891-bcf3-94c627e66009</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Type</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">DRY</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>0f86ba4c-6c99-4d86-94e4-4d5bf2020e85</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Scan_Conversion_X</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.0000095</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>7c6966c1-fc6b-4f23-8de9-8c9ab7837bb1</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Scan_Conversion_Y</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.000011</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>d0f62db6-6ff4-4f2b-8ddc-b3a7be62932c</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Align_Start_Pos</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">80000</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>7a0b056f-2f58-4710-a5dd-973ad205f2eb</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Align_End_Pos</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">180000</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>69ba59a2-190f-44ef-94fa-51f3ecae6440</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Align_Speed</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">150000</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>a5fdb4e2-8491-47c3-b257-49a752294207</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Align_Sb_Ratio</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.50</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>c39a3330-d131-40a3-839f-c04210a5715c</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Nosepiece_Objective_Tirf_Align_Threshold</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.95</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>8bda52b0-f3c0-4f76-a123-6f55ecf71fcd</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Dicturret_Prism_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">-</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>18ea0f1f-d5b0-4899-88e4-21fc0ffd3e3e</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Turret_Cube_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">TX2</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>a30af98b-8eb1-4338-928c-972f6e8a875c</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Turret_Cube_Magnification</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">1</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>2a53f7d7-af3b-4354-abf7-f1f4c3591928</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Field_Diaphragm</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">12</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>38031a39-40b1-49c0-8bf6-4123a99fa979</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Field_Diaphragm_Items_Item_Description</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">CIRC 6</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>54534d94-e93f-482e-b185-8418e7a4838a</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Field_Diaphragm_Items_Item_Type</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">CIRC</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>cf257639-c426-48ed-a263-1dd33592e0d8</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Field_Diaphragm_Items_Item_Type_Index</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">6</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>0904e378-e088-4978-8392-da171d7876e1</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Aperture_Diaphragm</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">6</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>ecea950e-0302-4e22-8c7a-a4704b3eb71c</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Fim</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">0.17</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>0a6aaefb-93d7-401d-9ce7-14389676135d</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_IL_Shutter_Lamp</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">1</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>6cffeedf-9eb5-4ae7-ba8a-df9e6bf45630</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Ports</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">1</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>5544810d-8019-4a71-932e-e087d32756fa</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Ports_Port_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">VISUAL</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>8ad1c085-fe6b-4167-9fea-a09bfd538a55</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Ports_Port_Magnification</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">10</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>aaf25f6d-64af-4c85-97cd-14a225920f52</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Ports_Port_Article_No</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">11507807</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>5754d4d6-155b-4312-a713-10d95e0feeb9</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Sideports_Prisms_Prism_Name</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">P,100</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>2dd0f53d-4d4b-4aad-a9ba-f615ca6a6c72</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Sideports_Num_Prisms</Name>
+                                <Type>System.String</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:string">2</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>a9e3cda9-7e99-4419-8b89-a4845785a512</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Illumination</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">0</Value>
+                              </ImageValue>
+                              <ImageValue>
+                                <Id>224594d7-55d4-4386-8a30-0128876d324f</Id>
+                                <LasImageId>cdc23af7-ac01-430d-b213-ed7cadf0874d</LasImageId>
+                                <Name>Microscope_Contrast</Name>
+                                <Type>System.Int32</Type>
+                                <Value xmlns:d17p1="http://www.w3.org/2001/XMLSchema" i:type="d17p1:int">31</Value>
+                              </ImageValue>
+                            </ImageValues>
+                          </LasImage>
+                        </Item>
+                      </Children>
+                    </Item>
+                  </Children>
+                </Item>
+              </Children>
+            </Item>
+          </Children>
+        </Item>
+      </Children>
+    </Item>
+  </Children>
+</Item>

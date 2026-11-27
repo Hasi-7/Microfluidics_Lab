@@ -1,0 +1,27 @@
+If you use MATLAB to make plots, use sharp bend 3D.mat; if you prefer other languages, you can use sharp bend 3D.dat.
+
+sharp bend 3D.mat:
+--xGrid: x coordinate, μm; 
+--yGrid: y coordinate, μm; 
+--zGrid: z coordinate, μm; 
+--vxGrid: x velocity, μm/s; 
+--vyGrid: y velocity, μm/s; 
+--vzGrid: z velocity, μm/s;
+--vMagnitudeGrid: velocity magnitude, μm/s;
+--pStaticGrid: static pressure relative to the outlet pressure, Pa;
+--The dimension of all variables is 60 (y direction) by 60 (x direction) by 20 (z direction), consisting of the channel flow region which is L-shaped and a region with NaN elements.
+
+sharp bend 3D.dat:
+--first row contains headers, the rest contain data
+--xGrid: x coordinate, μm; 
+--yGrid: y coordinate, μm; 
+--zGrid: z coordinate, μm; 
+--vxGrid: x velocity, μm/s; 
+--vyGrid: y velocity, μm/s; 
+--vzGrid: z velocity, μm/s;
+--vMagnitudeGrid: velocity magnitude, μm/s;
+--pStaticGrid: static pressure relative to the outlet pressure, Pa;
+--indxGrid: index of point in x direction;
+--indyGrid: index of point in y direction;
+--indzGrid: index of point in z direction;
+--The entire grid is is 60 (y direction) by 60 (x direction) by 20 (z direction), consisting of the channel flow region which is L-shaped and a region with NaN elements.
